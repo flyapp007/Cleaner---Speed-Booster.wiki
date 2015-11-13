@@ -10,17 +10,15 @@ android.permission.GET_TASKS
 
 This permission is to help you find out the current tasks running on your cellphone, and you can know which app is consuming more power via power consumption rank. Then you can kill the process if you wish to save your phone’s power. That is why this permission is needed.
 
+android.permission.MOUNT_UNMOUNT_FILESYSTEMS
+
+This permission is to allows mounting and unmounting file systems for removable storage.
+
+android.permission.RECEIVE_BOOT_COMPLETED
+
+This permission is to launch the Cleaner after the system startup.
 
 
-android.permission.READ_CONTACTS
+com.android.launcher.permission.INSTALL_SHORTCUT,com.android.launcher.permission.UNINSTALL_SHORTCUT
 
-This permission is in order to filter harassing phone calls and other ads calls.
-
-
-android.permission.RECEIVE_SMS
-
-This permission is in order to filter harassing sms and other sms.
-
-android.permission.READ_PHONE_STATE
-
-This permission is in order to filter harassing phone calls and other harassing sms.
+These two permissions is to uninstall the shortcut.
